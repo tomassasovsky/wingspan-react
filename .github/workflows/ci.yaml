@@ -28,7 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Spell Check
-        uses: streetsidesoftware/cspell-action@v9
+        uses: streetsidesoftware/cspell-action@v10
         with:
           files: |
             **/*.md
